@@ -60,13 +60,13 @@ GS | 3 | 10.4% | 3.5% | Congress 1, Influencers 2 | +3.2% | -6.5%
 1. Grok: score +1.47, return +19.2%, vs SPY +25.6%, vol +26.3%, maxDD -7.1%, ret/vol 3.71, direction +1.1%
 2. Dan Crenshaw: score +1.43, return +3.1%, vs SPY +8.7%, vol +13.2%, maxDD -5.2%, ret/vol 0.97, direction +16.9%
 3. GPT: score +0.96, return +10.5%, vs SPY +16.4%, vol +19.3%, maxDD -9.2%, ret/vol 2.44, direction +0.0%
-4. Citadel: score +0.30, return +1.6%, vs SPY +7.0%, vol +10.9%, maxDD -4.9%, ret/vol 0.59, direction -0.1%
+4. Citadel: score +0.30, return +1.6%, vs SPY +7.1%, vol +10.9%, maxDD -4.9%, ret/vol 0.59, direction -0.1%
 5. Jim Simons: score +0.22, return +0.8%, vs SPY +6.2%, vol +25.0%, maxDD -13.0%, ret/vol 0.13, direction +1.3%
 6. Claude: score +0.19, return +1.8%, vs SPY +7.3%, vol +13.3%, maxDD -7.6%, ret/vol 0.55, direction -1.8%
-7. Donald Trump: score +0.14, return +0.4%, vs SPY +5.7%, vol +15.3%, maxDD -5.2%, ret/vol 0.10, direction +0.1%
+7. Donald Trump: score +0.14, return +0.4%, vs SPY +5.8%, vol +15.3%, maxDD -5.2%, ret/vol 0.10, direction +0.1%
 8. Markwayne Mullin: score +0.08, return -0.2%, vs SPY +5.1%, vol +11.7%, maxDD -6.5%, ret/vol -0.07, direction +0.0%
 9. Nancy Pelosi: score -0.05, return -4.8%, vs SPY +0.3%, vol +28.9%, maxDD -15.6%, ret/vol -0.60, direction +1.0%
-10. InTheMoney: score -0.09, return -5.1%, vs SPY -0.0%, vol +28.7%, maxDD -16.7%, ret/vol -0.64, direction +0.6%
+10. InTheMoney: score -0.09, return -5.1%, vs SPY +0.0%, vol +28.7%, maxDD -16.7%, ret/vol -0.64, direction +0.6%
 11. AI Leaders: score -0.37, return -18.1%, vs SPY -13.7%, vol +41.1%, maxDD -25.8%, ret/vol -1.31, direction -0.3%
 12. DeepSeek: score -0.45, return -59.6%, vs SPY -57.4%, vol +184.6%, maxDD -65.4%, ret/vol -0.53, direction -6.3%
 13. Inverse Cramer: score -0.70, return -4.4%, vs SPY +0.7%, vol +14.9%, maxDD -8.3%, ret/vol -1.09, direction -7.1%
@@ -75,18 +75,18 @@ GS | 3 | 10.4% | 3.5% | Congress 1, Influencers 2 | +3.2% | -6.5%
 (excluded, history too short: Muse, Gemini, Tristan Thompson)
 
 ## Performance ranks 1Y (2025-11-02 to 2026-11-02); score = avg z of return/vol and direction (trend growth x R2)
-1. InTheMoney: score +1.23, return +34.0%, vs SPY +26.0%, vol +36.2%, maxDD -21.1%, ret/vol 0.91, direction +61.9%
+1. InTheMoney: score +1.23, return +34.0%, vs SPY +26.1%, vol +36.2%, maxDD -21.1%, ret/vol 0.91, direction +61.9%
 2. Inverse Cramer: score +0.98, return +32.2%, vs SPY +24.4%, vol +24.0%, maxDD -12.2%, ret/vol 1.30, direction +45.4%
-3. GPT: score +0.71, return +33.1%, vs SPY +25.1%, vol +19.3%, maxDD -9.4%, ret/vol 1.65, direction +28.6%
-4. Citadel: score +0.40, return +21.4%, vs SPY +14.1%, vol +13.1%, maxDD -10.3%, ret/vol 1.57, direction +20.8%
+3. GPT: score +0.71, return +33.1%, vs SPY +25.2%, vol +19.3%, maxDD -9.4%, ret/vol 1.65, direction +28.6%
+4. Citadel: score +0.40, return +21.4%, vs SPY +14.2%, vol +13.1%, maxDD -10.3%, ret/vol 1.57, direction +20.8%
 5. Grok: score +0.32, return +32.3%, vs SPY +24.4%, vol +27.4%, maxDD -19.1%, ret/vol 1.14, direction +28.2%
-6. Markwayne Mullin: score +0.23, return +18.4%, vs SPY +11.3%, vol +16.3%, maxDD -8.7%, ret/vol 1.09, direction +26.6%
+6. Markwayne Mullin: score +0.23, return +18.4%, vs SPY +11.4%, vol +16.3%, maxDD -8.7%, ret/vol 1.09, direction +26.6%
 7. Ron Wyden: score +0.22, return +19.6%, vs SPY +12.5%, vol +20.4%, maxDD -12.5%, ret/vol 0.94, direction +29.7%
-8. Point72: score -0.25, return +10.8%, vs SPY +4.2%, vol +30.0%, maxDD -18.1%, ret/vol 0.35, direction +28.4%
+8. Point72: score -0.25, return +10.8%, vs SPY +4.3%, vol +30.0%, maxDD -18.1%, ret/vol 0.35, direction +28.4%
 9. Dan Crenshaw: score -0.29, return +16.1%, vs SPY +9.2%, vol +17.1%, maxDD -15.2%, ret/vol 0.91, direction +14.3%
 10. DeepSeek: score -0.63, return -45.7%, vs SPY -48.9%, vol +95.8%, maxDD -65.4%, ret/vol -0.47, direction +35.0%
 11. Nancy Pelosi: score -1.38, return -5.3%, vs SPY -11.0%, vol +24.9%, maxDD -22.3%, ret/vol -0.21, direction +5.8%
-12. Jim Simons: score -1.54, return -6.2%, vs SPY -11.8%, vol +24.7%, maxDD -18.0%, ret/vol -0.24, direction +1.5%
+12. Jim Simons: score -1.54, return -6.2%, vs SPY -11.7%, vol +24.7%, maxDD -18.0%, ret/vol -0.24, direction +1.5%
 (excluded, history too short: Claude, Muse, Gemini, Donald Trump, Tristan Thompson, AI Leaders)
 
 ## Quality scores (final = 0.6*6M score + 0.4*1Y score, else 6M; each = mean z of return/vol and direction)
@@ -138,7 +138,7 @@ AMZN | 1.43 | Citadel (+0.89, 6.4%), InTheMoney (+0.20, 4.5%), Dan Crenshaw (+0.
 - 2026-10-23: equal-weight -0.6%, conviction-weight -3.5%, SPY -5.6%
 - 2026-10-27: equal-weight -1.5%, conviction-weight -4.0%, SPY -6.8%
 - 2026-10-28: equal-weight -2.3%, conviction-weight -4.9%, SPY -7.1%
-- 2026-10-29: equal-weight -1.6%, conviction-weight -4.2%, SPY -6.7%
+- 2026-10-29: equal-weight -1.6%, conviction-weight -4.2%, SPY -6.8%
 - 2026-10-30: equal-weight +3.4%, conviction-weight +0.7%, SPY -5.1%
 - 2026-11-02: equal-weight +3.7%, conviction-weight +0.5%, SPY -4.6%
 - 2026-11-03: equal-weight +0.8%, conviction-weight -1.0%, SPY -4.9%
