@@ -39,18 +39,18 @@ META | 6 | 39.8% | 6.6% | Congress 3, Influencers 3 | +4.7% | +25.0%
 GOOGL | 6 | 38.6% | 6.4% | Congress 3, Influencers 3 | +4.6% | +5.0%
 MSFT | 5 | 35.4% | 7.1% | Congress 3, Influencers 2 | +6.2% | -5.9%
 MU | 4 | 31.5% | 7.9% | AI Finance Labs 1, Influencers 3 | -11.6% | +20.7%
-VST | 4 | 25.0% | 6.3% | AI Finance Labs 1, Congress 1, Influencers 2 | +10.0% | +23.5%
-RTX | 4 | 22.6% | 5.6% | Congress 1, Influencers 3 | +7.4% | +8.1%
+VST | 4 | 25.0% | 6.3% | AI Finance Labs 1, Congress 1, Influencers 2 | +9.9% | +23.4%
+RTX | 4 | 22.6% | 5.6% | Congress 1, Influencers 3 | +7.5% | +8.2%
 GOOG | 4 | 20.7% | 5.2% | AI Finance Labs 1, Congress 1, Influencers 2 | +5.1% | +4.6%
-NRG | 4 | 20.1% | 5.0% | AI Finance Labs 4 | +3.8% | +21.2%
+NRG | 4 | 20.1% | 5.0% | AI Finance Labs 4 | +3.1% | +20.4%
 AMD | 3 | 21.4% | 7.1% | Influencers 3 | -5.1% | +16.4%
 TSLA | 3 | 20.5% | 6.8% | Congress 1, Influencers 2 | +4.7% | +2.3%
-TSM | 3 | 20.0% | 6.7% | Influencers 3 | -2.3% | +0.2%
-PINS | 3 | 19.4% | 6.5% | AI Finance Labs 3 | +3.8% | +11.3%
+TSM | 3 | 20.0% | 6.7% | Influencers 3 | -2.5% | -0.0%
+PINS | 3 | 19.4% | 6.5% | AI Finance Labs 3 | +3.9% | +11.4%
 BCRX | 3 | 18.2% | 6.1% | AI Finance Labs 3 | -4.7% | -7.2%
 LRCX | 3 | 17.1% | 5.7% | Congress 1, Influencers 2 | -10.3% | -8.6%
-PAM | 3 | 15.6% | 5.2% | AI Finance Labs 3 | +5.2% | +18.8%
-GS | 3 | 10.4% | 3.5% | Congress 1, Influencers 2 | +0.7% | +2.3%
+PAM | 3 | 15.6% | 5.2% | AI Finance Labs 3 | +5.1% | +18.6%
+GS | 3 | 10.4% | 3.5% | Congress 1, Influencers 2 | +0.6% | +2.2%
 
 ## Recent moves vs previous snapshot
 - GUSH: cut by 1 (cut: Dan Crenshaw)
@@ -111,16 +111,16 @@ ticker | conviction | holders (score, weight) | sector | 1W | 1M | YTD | recent 
 NVDA | 3.32 | Citadel (+0.89, 6.8%), InTheMoney (+0.20, 9.3%), Claude (+1.87, 5.1%), Grok (+0.36, 4.6%) | Technology | +2.9% | -8.6% | -23.7% | -
 SPY | 2.82 | Citadel (+0.89, 18.2%), Dan Crenshaw (+0.02, 8.9%) | Large Blend | +3.3% | +3.3% | +9.8% | -
 AAPL | 2.80 | Markwayne Mullin (+0.55, 10.5%), Citadel (+0.89, 7.8%), Dan Crenshaw (+0.02, 5.2%) | Technology | +5.2% | -2.4% | +27.6% | -
-BSX | 2.44 | GPT (+0.89, 8.6%), Grok (+0.36, 7.7%) | Healthcare | +3.9% | +6.7% | -50.6% | -
+BSX | 2.44 | GPT (+0.89, 8.6%), Grok (+0.36, 7.7%) | Healthcare | +3.8% | +6.6% | -50.7% | -
 TSLA | 2.26 | Citadel (+0.89, 7.7%), Inverse Cramer (+0.33, 7.5%) | Consumer Cyclical | +4.7% | +2.3% | -12.5% | -
-RTX | 2.25 | Inverse Cramer (+0.33, 7.5%), Markwayne Mullin (+0.55, 5.1%), InTheMoney (+0.20, 4.1%) | Industrials | +7.4% | +8.1% | +16.8% | -
+RTX | 2.25 | Inverse Cramer (+0.33, 7.5%), Markwayne Mullin (+0.55, 5.1%), InTheMoney (+0.20, 4.1%) | Industrials | +7.5% | +8.2% | +16.9% | -
 META | 2.15 | Citadel (+0.89, 6.3%), Markwayne Mullin (+0.55, 4.9%), InTheMoney (+0.20, 4.0%), Dan Crenshaw (+0.02, 9.2%) | Communication Services | +4.7% | +25.0% | +12.0% | -
 MSFT | 1.97 | Citadel (+0.89, 7.1%), InTheMoney (+0.20, 10.0%) | Technology | +6.2% | -5.9% | -2.7% | -
-PINS | 1.88 | Grok (+0.36, 7.2%), GPT (+0.89, 5.3%) | Communication Services | +3.8% | +11.3% | -20.5% | -
+PINS | 1.88 | Grok (+0.36, 7.2%), GPT (+0.89, 5.3%) | Communication Services | +3.9% | +11.4% | -20.4% | -
 PHVS | 1.79 | Claude (+1.87, 7.9%), GPT (+0.89, 4.1%) | Healthcare | -3.0% | -8.5% | +11.9% | -
 MU | 1.62 | Claude (+1.87, 5.5%), InTheMoney (+0.20, 8.7%) | Technology | -11.6% | +20.7% | +166.5% | -
 NBIX | 1.62 | GPT (+0.89, 6.9%), Claude (+1.87, 3.9%) | Healthcare | +1.5% | +0.6% | +15.9% | -
-NRG | 1.61 | Grok (+0.36, 7.6%), GPT (+0.89, 3.1%) | Utilities | +3.8% | +21.2% | -29.8% | -
+NRG | 1.61 | Grok (+0.36, 7.6%), GPT (+0.89, 3.1%) | Utilities | +3.1% | +20.4% | -30.3% | -
 APP | 1.49 | Inverse Cramer (+0.33, 5.8%), Claude (+1.87, 4.2%) | Communication Services | +12.3% | +32.7% | -25.0% | -
 AMZN | 1.43 | Citadel (+0.89, 6.4%), InTheMoney (+0.20, 4.5%), Dan Crenshaw (+0.02, 5.1%) | Consumer Cyclical | +5.7% | +8.7% | +18.8% | -
 
@@ -130,16 +130,16 @@ AMZN | 1.43 | Citadel (+0.89, 6.4%), InTheMoney (+0.20, 4.5%), Dan Crenshaw (+0.
 - STX conviction 1.32: Ron Wyden (-0.42, 7.7%), Point72 (-0.66, 4.9%); 1M +24.7%, YTD +119.2%
 
 ## Consensus forward tracking (return since list date vs SPY)
-- 2026-10-16: equal-weight +1.5%, conviction-weight -1.2%, SPY -2.7%
-- 2026-10-19: equal-weight +0.2%, conviction-weight -2.5%, SPY -3.1%
+- 2026-10-16: equal-weight +1.4%, conviction-weight -1.2%, SPY -2.7%
+- 2026-10-19: equal-weight +0.1%, conviction-weight -2.6%, SPY -3.1%
 - 2026-10-20: equal-weight +0.0%, conviction-weight -3.0%, SPY -3.4%
 - 2026-10-21: equal-weight -0.5%, conviction-weight -3.0%, SPY -3.9%
 - 2026-10-22: equal-weight -3.5%, conviction-weight -5.2%, SPY -2.8%
-- 2026-10-23: equal-weight +3.0%, conviction-weight -0.2%, SPY -2.3%
+- 2026-10-23: equal-weight +3.0%, conviction-weight -0.3%, SPY -2.3%
 - 2026-10-27: equal-weight +2.1%, conviction-weight -0.7%, SPY -3.5%
 - 2026-10-28: equal-weight +1.3%, conviction-weight -1.7%, SPY -3.8%
 - 2026-10-29: equal-weight +2.0%, conviction-weight -1.0%, SPY -3.5%
-- 2026-10-30: equal-weight +6.7%, conviction-weight +3.8%, SPY -1.7%
+- 2026-10-30: equal-weight +6.7%, conviction-weight +3.7%, SPY -1.7%
 - 2026-11-02: equal-weight +6.9%, conviction-weight +3.6%, SPY -1.3%
 - 2026-11-03: equal-weight +3.9%, conviction-weight +2.3%, SPY -1.6%
 Not backtested; information only, not investment advice.
